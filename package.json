@@ -1,0 +1,13 @@
+
+{
+  "name": "ai-story-studio-backend",
+  "version": "1.0.0",
+  "description": "Backend for AI Story Studio",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
